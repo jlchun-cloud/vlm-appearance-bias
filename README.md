@@ -2,6 +2,18 @@
 
 CSCI 566 group project studying how race, gender, and physical characteristics affect occupation predictions in Vision-Language Models.
 
+## Team Members
+
+*(Listed in alphabetical order by last name)*
+
+- Zhiyan Chen
+- Julia Chun
+- Yueqi Dong
+- Divija Godse
+- Marina Lee
+- Amisha Nambiar
+- Siyi Zhou
+
 ## Dataset Setup (USC CARC)
 
 Go to USC CARC OnDemand and select JupyterLab from the left sidebar. 
